@@ -528,6 +528,73 @@
         .memory-item:hover .memory-overlay {
             opacity: 1;
         }
+        ```css
+/* Birthday Gallery Fixed Footer */
+.birthday-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 60px;
+    padding: 12px 25px;
+    background: rgba(15, 10, 20, 0.95);
+    backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-love {
+    font-size: 13px;
+}
+
+.footer-love span {
+    animation: heartbeat 1s infinite;
+    display: inline-block;
+}
+
+.footer-developer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+}
+
+.footer-developer strong {
+    color: #ff8fab;
+}
+
+.footer-developer a {
+    color: #25D366;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.3); }
+}
+
+@media(max-width:600px) {
+    .birthday-footer {
+        flex-direction: column;
+        gap: 7px;
+        padding: 10px 5px;
+    }
+
+    .footer-developer {
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .footer-love {
+        font-size: 11px;
+    }
+}
+```
     </style>
 </head>
 
@@ -663,6 +730,20 @@ Stay Happy, Stay Blessed & Keep Smiling! ❤️
         <div style="text-align: center; padding: 100px 0;">
             <button class="btn-neon" onclick="location.reload()">Replay The Magic</button>
         </div>
+<!-- Birthday Footer -->
+<footer class="birthday-footer">
+    <div class="footer-love">
+        Made for you with <span>❤️</span>
+    </div>
+
+    <div class="footer-developer">
+        <span>Developed by <strong>Amit Chauhan</strong></span>
+        <a href="https://wa.me/917900970024" target="_blank">
+            💬 +91 7900970024
+        </a>
+    </div>
+</footer>
+```
     </section>
 
     <audio id="birthday-audio" loop>
